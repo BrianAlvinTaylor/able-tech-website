@@ -140,24 +140,48 @@ h3 { font-size: 1.45rem; }
   margin-bottom: 0;
 }
 
+.home-studio .studio-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 10px;
+}
+
+.studio-new-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border: 1px solid #9addca;
+  border-radius: 999px;
+  background: #d7f7e9;
+  color: #145547;
+  font-size: .72rem;
+  font-weight: 850;
+  letter-spacing: .08em;
+}
+
 .studio-youtube-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   min-height: 46px;
   padding: 7px 13px 7px 8px;
-  border: 1px solid #dcb2ba;
+  border: 1px solid #a9c1ed;
   border-radius: 999px;
-  background: #fff5f6;
-  color: #8f1633;
+  background: #f1f6ff;
+  color: #244d87;
   font-size: .9rem;
   font-weight: 800;
   text-decoration: none;
 }
 
+.studio-youtube-badge > span:last-child {
+  white-space: nowrap;
+}
+
 .studio-youtube-badge:hover {
-  background: #fbe3ea;
-  color: #711128;
+  background: #e2edff;
+  color: #17376b;
 }
 
 .studio-youtube-badge:focus-visible {
@@ -171,7 +195,7 @@ h3 { font-size: 1.45rem; }
   height: 32px;
   place-items: center;
   border-radius: 50%;
-  background: #b21942;
+  background: #2855a2;
 }
 
 .studio-youtube-mark::before {
