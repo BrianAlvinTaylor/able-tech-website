@@ -295,3 +295,69 @@ h3 { font-size: 1.45rem; }
 .studio-watch .studio-watch-lesson h2 {
   margin-bottom: 10px;
 }
+
+.christmas-home {
+  margin-block: 30px 0;
+  padding: 34px clamp(18px, 4vw, 50px) 42px;
+  border: 1px solid #344b58;
+  border-radius: 26px;
+  background: radial-gradient(ellipse at 50% 0, #1d444e, #101f30 73%);
+  text-align: center;
+}
+.christmas-home .eyebrow { margin: 0 0 12px; color: #a6e8d6; font-size: .77rem; font-weight: 800; letter-spacing: .16em; }
+.christmas-home h2 { margin: 0; color: #fff7e9; font-size: clamp(2.75rem, 6vw, 5.25rem); }
+.christmas-intro { margin: 12px 0 25px; color: #e1ecf2; }
+.christmas-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.christmas-card {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  overflow: hidden;
+  border-radius: 15px;
+  background: #fbf2dd;
+  color: #172b35;
+  text-align: left;
+}
+.christmas-video { background: #e7f4f4; }
+.christmas-card-art { display: grid; place-items: center; min-width: 0; padding: 9px; background: #e2e8d7; }
+.christmas-video .christmas-card-art { background: #ccdfde; }
+.christmas-card-art img { display: block; width: 100%; height: auto; object-fit: contain; border-radius: 6px; }
+.christmas-card-copy { display: flex; flex-direction: column; align-items: start; padding: 16px; }
+.christmas-card h3 { margin: 0; font-size: clamp(1.12rem, 1.85vw, 1.47rem); line-height: 1.14; }
+.christmas-card p { margin: 7px 0 13px; font-size: .86rem; line-height: 1.4; }
+.christmas-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 42px;
+  max-width: 100%;
+  margin-top: auto;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: #165848;
+  color: #fff;
+  font-size: .84rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.christmas-video .christmas-action { background: #254f85; }
+.christmas-action:hover { filter: brightness(1.08); }
+.christmas-action:focus-visible { outline: 3px solid #165848; outline-offset: 3px; }
+.christmas-video .christmas-action:focus-visible { outline-color: #254f85; }
+.christmas-home + .hero { min-height: auto; padding-block: 70px; }
+
+@media (max-width: 930px) {
+  .christmas-card { grid-template-columns: 1fr; }
+  .christmas-card-art img { height: 105px; }
+}
+@media (max-width: 640px) {
+  .christmas-home { margin-top: 15px; padding: 23px 13px 19px; }
+  .christmas-intro { max-width: 28ch; margin: 9px auto 16px; }
+  .christmas-choices { grid-template-columns: 1fr; gap: 10px; }
+  .christmas-card { grid-template-columns: 88px minmax(0, 1fr); }
+  .christmas-card-art { padding: 5px; }
+  .christmas-card-art img { height: auto; }
+  .christmas-card-copy { padding: 11px; }
+  .christmas-card p { margin-block: 3px 8px; }
+}
